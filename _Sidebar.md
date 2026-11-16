@@ -11,3 +11,4 @@
 - [Interface conventions](Interface-conventions)
 - [Runtime event path](Runtime-event-path)
 - [Begin here: documentation contract](Begin-here-documentation-contract)
+- [Team templates: portable teams on one start rail](Team-templates-portable-teams-on-one-start-rail)
