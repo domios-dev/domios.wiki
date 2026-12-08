@@ -14,3 +14,4 @@ Install and build instructions are in the [README](https://github.com/domios-dev
 - [Runtime event path](Runtime-event-path)
 - [Begin here: documentation contract](Begin-here-documentation-contract)
 - [Team templates: portable teams on one start rail](Team-templates-portable-teams-on-one-start-rail)
+- [Workspace Apps Protocol (`domios.app/1`)](Workspace-Apps-Protocol-domiosapp1)
